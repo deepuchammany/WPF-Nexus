@@ -1,0 +1,78 @@
+# Global Git ignore for this .NET/WPF solution
+
+# Build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+out/
+publish/
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider/JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# Dotnet artifacts
+artifacts/
+project.lock.json
+project.fragment.lock.json
+
+# Runtime files
+*.dll
+*.exe
+*.pdb
+
+# Logs and databases
+*.log
+*.sqlite
+*.db
+TestResults/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# User secrets / environment-specific settings
+# Keep appsettings.json tracked but ignore development secrets
+**/appsettings.Development.json
+secrets.json
+
+# Coverage and test outputs
+coverage/
+*.coverage
+*.coveragexml
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# NUnit
+*.VisualState.xml
+
+# StyleCop
+StyleCopReport.xml
+
+# Avoid committing IDE/editor swap/temp files
+*~
+# End of .gitignore
